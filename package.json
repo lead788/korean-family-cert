@@ -1,0 +1,53 @@
+{
+  "name": "korean-family-cert",
+  "version": "1.0.0",
+  "description": "기본증명서, 가족관계증명서, 혼인관계증명서를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean basic, family relation and marriage relation certificates.",
+  "keywords": [
+    "korean",
+    "korea",
+    "family-certificate",
+    "basic-certificate",
+    "marriage-certificate",
+    "가족관계증명서",
+    "기본증명서",
+    "혼인관계증명서",
+    "가족관계증명서발급",
+    "증명서자동발급",
+    "서류제출",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_family_cert_family?utm_source=npm&utm_medium=lib&utm_campaign=korean-family-cert",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-family-cert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-family-cert/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
