@@ -40,7 +40,7 @@ export interface RequestFamilyCertFamilyInput {
 	add_cntr?: string;
 	/** 신청 사유. 개인 신분 또는 가족관계 확인(11, 기본)·국내 기관 제출(12)·연말정산(13)·해외 제출(14)·본인 확인 등 기타(15) */
 	issue_reason?: string;
-	/** 결과 형식. pdf(PDF 원본 포함, 기본)·j on(발급 정보만) */
+	/** 결과 형식. pdf(PDF 원본 포함, 기본)·json(발급 정보만) */
 	format?: string;
 }
 /** 가족관계증명서 조회 요청 */
@@ -74,7 +74,7 @@ export interface RequestFamilyCertBasicInput {
 	add_cntr?: string;
 	/** 신청 사유. 개인 신분 또는 가족관계 확인(11, 기본)·국내 기관 제출(12)·연말정산(13)·해외 제출(14)·본인 확인 등 기타(15) */
 	issue_reason?: string;
-	/** 결과 형식. pdf(PDF 원본 포함, 기본)·j on(발급 정보만) */
+	/** 결과 형식. pdf(PDF 원본 포함, 기본)·json(발급 정보만) */
 	format?: string;
 }
 /** 기본증명서 조회 요청 */
@@ -108,7 +108,7 @@ export interface RequestFamilyCertMarriageInput {
 	add_cntr?: string;
 	/** 신청 사유. 개인 신분 또는 가족관계 확인(11, 기본)·국내 기관 제출(12)·연말정산(13)·해외 제출(14)·본인 확인 등 기타(15) */
 	issue_reason?: string;
-	/** 결과 형식. pdf(PDF 원본 포함, 기본)·j on(발급 정보만) */
+	/** 결과 형식. pdf(PDF 원본 포함, 기본)·json(발급 정보만) */
 	format?: string;
 }
 /** 혼인관계증명서 조회 요청 */
@@ -142,7 +142,7 @@ export interface RequestFamilyCertBundleInput {
 	add_cntr?: string;
 	/** 신청 사유. 개인 신분 또는 가족관계 확인(11, 기본)·국내 기관 제출(12)·연말정산(13)·해외 제출(14)·본인 확인 등 기타(15) */
 	issue_reason?: string;
-	/** 결과 형식. pdf(PDF 원본 포함, 기본)·j on(발급 정보만) */
+	/** 결과 형식. pdf(PDF 원본 포함, 기본)·json(발급 정보만) */
 	format?: string;
 }
 /** 가족관계 증명서 통합 조회 요청 */

@@ -1,7 +1,7 @@
 {
   "name": "korean-family-cert",
-  "version": "1.0.2",
-  "description": "기본증명서, 가족관계증명서, 혼인관계증명서를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean basic, family relation and marriage relation certificates.",
+  "version": "1.0.3",
+  "description": "기본증명서, 가족관계증명서, 혼인관계증명서를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean basic, family relation and marriage relation certificates. | requestFamilyCertFamily(), requestFamilyCertBasic(), requestFamilyCertMarriage(), requestFamilyCertBundle() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
